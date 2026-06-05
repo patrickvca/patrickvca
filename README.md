@@ -23,4 +23,4 @@ Aplicação desenvolvida para ajudar no controle financeiro pessoal, com foco em
 
 📫 Onde me encontrar
 
-- LinkedIn: [coloque seu link aqui](https://www.linkedin.com/in/patrick-oliveirag/)
+- LinkedIn: https://www.linkedin.com/in/patrick-oliveirag/
