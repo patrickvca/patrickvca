@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="434" height="214" viewBox="0 0 434 214" role="img" aria-labelledby="t">
+<title id="t">Site para psicóloga: Apresentação, dúvidas frequentes e agendamento direto pelo WhatsApp, preparado para aparecer no Google. Tecnologias: React, TypeScript, Tailwind, Motion.</title>
+<style>
+  text { font-family: Kanit, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#020B1F"/>
+    <stop offset="0.37" stop-color="#1D4ED8"/>
+    <stop offset="0.72" stop-color="#1E3A8A"/>
+    <stop offset="1" stop-color="#0284C7"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1D4ED8"/>
+    <stop offset="1" stop-color="#38BDF8"/>
+  </linearGradient>
+</defs>
+<clipPath id="round"><rect width="434" height="214" rx="14"/></clipPath>
+<rect x="0.5" y="0.5" width="433" height="213" rx="14" fill="#10141C" stroke="#D7E2EA" stroke-opacity="0.14"/>
+<rect x="0" y="0" width="434" height="3" fill="url(#line)" opacity="0.85" clip-path="url(#round)"/>
+<text class="mono" x="26" y="38" font-size="11.5" fill="#38BDF8" letter-spacing="0.4">SITE PROFISSIONAL · CLIENTE</text>
+<rect x="355.3" y="22" width="54.7" height="24" rx="12" fill="#1D4ED8" fill-opacity="0.16" stroke="#3B82F6" stroke-opacity="0.45"/>
+<circle class="pulse" cx="368.3" cy="34" r="3.5" fill="#38BDF8"/>
+<text class="mono" x="377.3" y="38" font-size="10.5" font-weight="700" fill="#D7E2EA">NO AR</text>
+<text x="26" y="72" font-size="22" font-weight="700" fill="#D7E2EA">Site para psicóloga</text>
+<text x="404" y="72" font-size="18" fill="#5B6676" text-anchor="end">↗</text>
+<text x="26" y="98" font-size="13.5" fill="#8B98A8">Apresentação, dúvidas frequentes e agendamento direto</text><text x="26" y="118" font-size="13.5" fill="#8B98A8">pelo WhatsApp, preparado para aparecer no Google.</text>
+<rect x="26" y="170" width="52.8" height="22" rx="11" fill="#141A26" stroke="#D7E2EA" stroke-opacity="0.16"/><text class="mono" x="52.4" y="185" font-size="11.5" fill="#D7E2EA" fill-opacity="0.85" text-anchor="middle">React</text><rect x="86.77600000000001" y="170" width="84.3" height="22" rx="11" fill="#141A26" stroke="#D7E2EA" stroke-opacity="0.16"/><text class="mono" x="128.9" y="185" font-size="11.5" fill="#D7E2EA" fill-opacity="0.85" text-anchor="middle">TypeScript</text><rect x="179.09880000000004" y="170" width="67.2" height="22" rx="11" fill="#141A26" stroke="#D7E2EA" stroke-opacity="0.16"/><text class="mono" x="212.7" y="185" font-size="11.5" fill="#D7E2EA" fill-opacity="0.85" text-anchor="middle">Tailwind</text><rect x="254.28200000000004" y="170" width="59.7" height="22" rx="11" fill="#141A26" stroke="#D7E2EA" stroke-opacity="0.16"/><text class="mono" x="284.1" y="185" font-size="11.5" fill="#D7E2EA" fill-opacity="0.85" text-anchor="middle">Motion</text>
+</svg>

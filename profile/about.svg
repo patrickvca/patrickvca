@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="230" viewBox="0 0 880 230" role="img" aria-labelledby="t">
+<title id="t">Desenvolvedor web em Vitória da Conquista (BA) e estudante de Ciência da Computação na Uninter. Crio sites, lojas virtuais, sistemas e chatbots para empresas e profissionais que querem vender pela internet e organizar a rotina, do primeiro rascunho ao suporte depois da entrega. Atendimento direto, sem intermediários. Entrega com guia de uso. Suporte depois da entrega.</title>
+<style>
+  text { font-family: Kanit, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#020B1F"/>
+    <stop offset="0.37" stop-color="#1D4ED8"/>
+    <stop offset="0.72" stop-color="#1E3A8A"/>
+    <stop offset="1" stop-color="#0284C7"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1D4ED8"/>
+    <stop offset="1" stop-color="#38BDF8"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="229" rx="14" fill="#10141C" stroke="#D7E2EA" stroke-opacity="0.14"/>
+<text class="mono" x="32" y="42" font-size="13" fill="#5B6676"><tspan fill="#38BDF8">$</tspan> whoami</text>
+<text x="32" y="78" font-size="16" fill="#D7E2EA" fill-opacity="0.92">Desenvolvedor web em Vitória da Conquista (BA) e estudante de</text><text x="32" y="104" font-size="16" fill="#D7E2EA" fill-opacity="0.92">Ciência da Computação na Uninter. Crio sites, lojas virtuais,</text><text x="32" y="130" font-size="16" fill="#D7E2EA" fill-opacity="0.92">sistemas e chatbots para empresas e profissionais que</text><text x="32" y="156" font-size="16" fill="#D7E2EA" fill-opacity="0.92">querem vender pela internet e organizar a rotina, do primeiro</text><text x="32" y="182" font-size="16" fill="#D7E2EA" fill-opacity="0.92">rascunho ao suporte depois da entrega.</text>
+<rect x="554" y="56" width="1" height="140" fill="#D7E2EA" fill-opacity="0.12"/>
+<text class="mono" x="578" y="42" font-size="13" fill="#5B6676"><tspan fill="#38BDF8">$</tspan> como trabalho</text>
+<circle cx="587" cy="82" r="9" fill="#1D4ED8" fill-opacity="0.18" stroke="#3B82F6" stroke-opacity="0.6"/><path d="M583 82 l3 3 l5 -6" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="608" y="87" font-size="14.5" fill="#D7E2EA">Atendimento direto, sem intermediários</text><circle cx="587" cy="122" r="9" fill="#1D4ED8" fill-opacity="0.18" stroke="#3B82F6" stroke-opacity="0.6"/><path d="M583 122 l3 3 l5 -6" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="608" y="127" font-size="14.5" fill="#D7E2EA">Entrega com guia de uso</text><circle cx="587" cy="162" r="9" fill="#1D4ED8" fill-opacity="0.18" stroke="#3B82F6" stroke-opacity="0.6"/><path d="M583 162 l3 3 l5 -6" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="608" y="167" font-size="14.5" fill="#D7E2EA">Suporte depois da entrega</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="224" viewBox="0 0 880 224" role="img" aria-labelledby="t">
+<title id="t">Sites e landing pages: Para ser encontrado no Google e receber contatos pelo WhatsApp.; Lojas virtuais: Catálogo, carrinho, frete pelo CEP e Pix, cartão e boleto.; Sistemas e CRM: Clientes, vendas, estoque e finanças em um só lugar.; Chatbots e automações: Atendimento automático e fim das tarefas repetitivas.</title>
+<style>
+  text { font-family: Kanit, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="879" height="223" rx="14" fill="#10141C" stroke="#D7E2EA" stroke-opacity="0.14"/>
+<rect x="440" y="36" width="1" height="152" fill="#D7E2EA" fill-opacity="0.1"/><rect x="40" y="112" width="800" height="1" fill="#D7E2EA" fill-opacity="0.1"/>
+<rect x="40.0" y="36" width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/>
+<rect x="52.0" y="50" width="26" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M52.0 56h26" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56.0" cy="53" r="0.8" fill="#38BDF8"/><circle cx="59.5" cy="53" r="0.8" fill="#38BDF8"/>
+<text x="108.0" y="54" font-size="18" font-weight="600" fill="#D7E2EA">Sites e landing pages</text>
+<text x="108.0" y="76" font-size="15" fill="#8B98A8">Para ser encontrado no Google e receber</text><text x="108.0" y="96" font-size="15" fill="#8B98A8">contatos pelo WhatsApp.</text>
+<rect x="456.0" y="36" width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/>
+<path d="M470.0 57h22l-2 15h-18z" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M476.0 57v-2a5 5 0 0 1 10 0v2" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="524.0" y="54" font-size="18" font-weight="600" fill="#D7E2EA">Lojas virtuais</text>
+<text x="524.0" y="76" font-size="15" fill="#8B98A8">Catálogo, carrinho, frete pelo CEP e Pix,</text><text x="524.0" y="96" font-size="15" fill="#8B98A8">cartão e boleto.</text>
+<rect x="40.0" y="124" width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/>
+<path d="M54.0 160h24" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M57.0 156v-7M64.0 156v-12M71.0 156v-9M77.0 156v-15" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108.0" y="142" font-size="18" font-weight="600" fill="#D7E2EA">Sistemas e CRM</text>
+<text x="108.0" y="164" font-size="15" fill="#8B98A8">Clientes, vendas, estoque e finanças em</text><text x="108.0" y="184" font-size="15" fill="#8B98A8">um só lugar.</text>
+<rect x="456.0" y="124" width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/>
+<rect x="469.0" y="141" width="24" height="16" rx="5" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M475.0 157l-3 4v-4" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="477.0" cy="149" r="1.4" fill="#38BDF8"/><circle cx="485.0" cy="149" r="1.4" fill="#38BDF8"/>
+<text x="524.0" y="142" font-size="18" font-weight="600" fill="#D7E2EA">Chatbots e automações</text>
+<text x="524.0" y="164" font-size="15" fill="#8B98A8">Atendimento automático e fim das</text><text x="524.0" y="184" font-size="15" fill="#8B98A8">tarefas repetitivas.</text>
+</svg>
