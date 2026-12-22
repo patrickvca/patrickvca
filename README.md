@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://modelo-crm-three.vercel.app"><img src="profile/project-crm.svg" width="49%" alt="CRM de vendas: funil, contatos, agenda, metas e relatórios" /></a>
-  <a href="https://youtu.be/wBjbv9S2FhU"><img src="profile/project-chatbot.svg" width="49%" alt="Chatbot com IA para WhatsApp" /></a>
+  <a href="https://youtu.be/-SzZYPWcShQ"><img src="profile/project-chatbot.svg" width="49%" alt="Chatbot com IA para WhatsApp" /></a>
   <a href="https://soufinance.com.br"><img src="profile/project-finance.svg" width="49%" alt="Finance: app de controle financeiro" /></a>
   <a href="https://cardapiodigital-demo.vercel.app"><img src="profile/project-cardapio.svg" width="49%" alt="Cardápio digital para restaurantes" /></a>
   <a href="https://ellizecollection.com.br"><img src="profile/project-ellize.svg" width="49%" alt="Ellize Collection: loja virtual de moda" /></a>
